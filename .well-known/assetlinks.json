@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.matheusnunes_ops.twa",
+        "sha256_cert_fingerprints": ["8D:10:BA:E1:9C:9F:19:0D:94:EC:B1:00:C9:1D:3A:05:9A:C7:1F:FD:05:0D:6D:DD:1B:B5:8A:32:29:14:3D:81"]
+      }
+    }]
